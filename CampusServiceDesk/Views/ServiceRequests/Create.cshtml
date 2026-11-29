@@ -1,0 +1,73 @@
+﻿@model CampusServiceDesk.Models.ServiceRequestInput
+
+@{
+    ViewData["Title"] = "Create Service Request";
+}
+
+<div class="container mt-4">
+    <div class="card shadow p-4 mx-auto" style="max-width: 650px;">
+        <h2 class="mb-3">Submit a Service Request</h2>
+
+        <p class="text-muted">
+            Fill in the details below to submit your campus issue.
+        </p>
+
+        <form asp-action="Create" method="post">
+            @Html.AntiForgeryToken()
+
+            <div class="mb-3">
+                <label asp-for="StudentName" class="form-label">Student Name</label>
+                <input asp-for="StudentName" class="form-control"
+                       placeholder="Enter your full name" />
+                <span asp-validation-for="StudentName"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="EnrollmentNo" class="form-label">Enrollment Number</label>
+                <input asp-for="EnrollmentNo" class="form-control"
+                       placeholder="Enter enrollment number" />
+                <span asp-validation-for="EnrollmentNo"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Category" class="form-label">Category</label>
+                <select asp-for="Category" class="form-select">
+                    <option value="">-- Select Category --</option>
+                    <option value="IT Support">IT Support</option>
+                    <option value="Maintenance">Maintenance</option>
+                    <option value="Library">Library</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Other">Other</option>
+                </select>
+                <span asp-validation-for="Category"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Description" class="form-label">Description</label>
+                <textarea asp-for="Description" class="form-control"
+                          rows="4"
+                          placeholder="Describe your issue"></textarea>
+                <span asp-validation-for="Description"
+                      class="text-danger"></span>
+            </div>
+
+            <div asp-validation-summary="ModelOnly"
+                 class="text-danger mb-3"></div>
+
+            <button type="submit" class="btn btn-primary">
+                Submit Request
+            </button>
+
+            <a asp-action="Index" class="btn btn-secondary">
+                Back
+            </a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

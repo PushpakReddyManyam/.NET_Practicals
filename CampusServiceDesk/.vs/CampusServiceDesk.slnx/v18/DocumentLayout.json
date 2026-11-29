@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|c:\\users\\pushp\\source\\repos\\campusservicedesk\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|c:\\users\\pushp\\source\\repos\\campusservicedesk\\views\\servicerequests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|solutionrelative:views\\servicerequests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|c:\\users\\pushp\\source\\repos\\campusservicedesk\\views\\servicerequests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|solutionrelative:views\\servicerequests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|c:\\users\\pushp\\source\\repos\\campusservicedesk\\controllers\\servicerequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|solutionrelative:controllers\\servicerequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|c:\\users\\pushp\\source\\repos\\campusservicedesk\\controllers\\servicerequestsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|solutionrelative:controllers\\servicerequestsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|c:\\users\\pushp\\source\\repos\\campusservicedesk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|c:\\users\\pushp\\source\\repos\\campusservicedesk\\data\\campusdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|solutionrelative:data\\campusdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|c:\\users\\pushp\\source\\repos\\campusservicedesk\\campusservicedesk.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|solutionrelative:campusservicedesk.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|c:\\users\\pushp\\source\\repos\\campusservicedesk\\models\\servicerequestinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|solutionrelative:models\\servicerequestinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|c:\\users\\pushp\\source\\repos\\campusservicedesk\\models\\servicerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{278C94E5-7B22-45FF-8FF8-C312485F93B2}|CampusServiceDesk.csproj|solutionrelative:models\\servicerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwCcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T17:23:09.516Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Views\\ServiceRequests\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\ServiceRequests\\Create.cshtml",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Views\\ServiceRequests\\Create.cshtml",
+              "RelativeToolTip": "Views\\ServiceRequests\\Create.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAmwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T17:22:10.799Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Views\\ServiceRequests\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\ServiceRequests\\Index.cshtml",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Views\\ServiceRequests\\Index.cshtml",
+              "RelativeToolTip": "Views\\ServiceRequests\\Index.cshtml",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAmwHEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T17:20:04.718Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServiceRequestsController.cs",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Controllers\\ServiceRequestsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ServiceRequestsController.cs",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Controllers\\ServiceRequestsController.cs",
+              "RelativeToolTip": "Controllers\\ServiceRequestsController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAmwFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:18:04.827Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServiceRequestsApiController.cs",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Controllers\\ServiceRequestsApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ServiceRequestsApiController.cs",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Controllers\\ServiceRequestsApiController.cs",
+              "RelativeToolTip": "Controllers\\ServiceRequestsApiController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:17:17.595Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwCgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:16:33.499Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CampusDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Data\\CampusDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\CampusDbContext.cs",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Data\\CampusDbContext.cs",
+              "RelativeToolTip": "Data\\CampusDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:15:54.277Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CampusServiceDesk",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\CampusServiceDesk.csproj",
+              "RelativeDocumentMoniker": "CampusServiceDesk.csproj",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\CampusServiceDesk.csproj",
+              "RelativeToolTip": "CampusServiceDesk.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-29T17:15:21.507Z",
+              "EditorCaption": "",
+              "OwnerCaption": "CampusServiceDesk"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServiceRequestInput.cs",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Models\\ServiceRequestInput.cs",
+              "RelativeDocumentMoniker": "Models\\ServiceRequestInput.cs",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Models\\ServiceRequestInput.cs",
+              "RelativeToolTip": "Models\\ServiceRequestInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:14:42.458Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ServiceRequest.cs",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Models\\ServiceRequest.cs",
+              "RelativeDocumentMoniker": "Models\\ServiceRequest.cs",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\CampusServiceDesk\\Models\\ServiceRequest.cs",
+              "RelativeToolTip": "Models\\ServiceRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:13:52.691Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
