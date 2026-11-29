@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pushp\\source\\repos\\Leave Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C05F90-37B3-46F7-BB43-1186F3AAF803}|Leave Management System.csproj|C:\\Users\\pushp\\source\\repos\\Leave Management System\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A5C05F90-37B3-46F7-BB43-1186F3AAF803}|Leave Management System.csproj|solutionrelative:default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C05F90-37B3-46F7-BB43-1186F3AAF803}|Leave Management System.csproj|C:\\Users\\pushp\\source\\repos\\Leave Management System\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C05F90-37B3-46F7-BB43-1186F3AAF803}|Leave Management System.csproj|solutionrelative:default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C05F90-37B3-46F7-BB43-1186F3AAF803}|Leave Management System.csproj|c:\\users\\pushp\\source\\repos\\leave management system\\leave.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A5C05F90-37B3-46F7-BB43-1186F3AAF803}|Leave Management System.csproj|solutionrelative:leave.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C05F90-37B3-46F7-BB43-1186F3AAF803}|Leave Management System.csproj|C:\\Users\\pushp\\source\\repos\\Leave Management System\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A5C05F90-37B3-46F7-BB43-1186F3AAF803}|Leave Management System.csproj|solutionrelative:login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C05F90-37B3-46F7-BB43-1186F3AAF803}|Leave Management System.csproj|C:\\Users\\pushp\\source\\repos\\Leave Management System\\leave.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C05F90-37B3-46F7-BB43-1186F3AAF803}|Leave Management System.csproj|solutionrelative:leave.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C05F90-37B3-46F7-BB43-1186F3AAF803}|Leave Management System.csproj|C:\\Users\\pushp\\source\\repos\\Leave Management System\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C05F90-37B3-46F7-BB43-1186F3AAF803}|Leave Management System.csproj|solutionrelative:login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\Leave Management System\\default.aspx.cs",
+              "RelativeDocumentMoniker": "default.aspx.cs",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\Leave Management System\\default.aspx.cs",
+              "RelativeToolTip": "default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T17:30:08.715Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "leave.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\Leave Management System\\leave.aspx.cs",
+              "RelativeDocumentMoniker": "leave.aspx.cs",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\Leave Management System\\leave.aspx.cs",
+              "RelativeToolTip": "leave.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T17:45:55.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\Leave Management System\\login.aspx.cs",
+              "RelativeDocumentMoniker": "login.aspx.cs",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\Leave Management System\\login.aspx.cs",
+              "RelativeToolTip": "login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T17:27:41.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "leave.aspx",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\Leave Management System\\leave.aspx",
+              "RelativeDocumentMoniker": "leave.aspx",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\Leave Management System\\leave.aspx",
+              "RelativeToolTip": "leave.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-09-12T17:23:47.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "default.aspx",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\Leave Management System\\default.aspx",
+              "RelativeDocumentMoniker": "default.aspx",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\Leave Management System\\default.aspx",
+              "RelativeToolTip": "default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-09-12T17:23:12.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "login.aspx",
+              "DocumentMoniker": "C:\\Users\\pushp\\source\\repos\\Leave Management System\\login.aspx",
+              "RelativeDocumentMoniker": "login.aspx",
+              "ToolTip": "C:\\Users\\pushp\\source\\repos\\Leave Management System\\login.aspx",
+              "RelativeToolTip": "login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-09-12T17:22:40.668Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

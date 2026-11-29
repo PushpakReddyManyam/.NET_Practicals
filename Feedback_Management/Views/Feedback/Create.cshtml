@@ -1,0 +1,34 @@
+﻿
+@model Feedback_Management.Models.Feedback
+
+<h2>Student Feedback Form</h2>
+
+@using (Html.BeginForm("Create", "Feedback", FormMethod.Post))
+{
+    <label>Enrollment No</label>
+    @Html.TextBoxFor(m => m.Enrollment)
+    <br />
+    <br />
+
+    <label>Student Name</label>
+    @Html.TextBoxFor(m => m.StudentName)
+    <br />
+    <br />
+
+    <label>Subject</label>
+    @Html.TextBoxFor(m => m.Subject)
+    <br />
+    <br />
+
+    <label>Rating</label>
+    @Html.TextBoxFor(m => m.Rating, new { type = "number" })
+    <br />
+    <br />
+
+    <label>Comment</label>
+    @Html.TextAreaFor(m => m.Comment)
+    <br />
+    <br />
+
+    <input type="submit" value="Submit" />
+}
